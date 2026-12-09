@@ -1,6 +1,6 @@
 # EKIDIO LAB: free Audio Unit plugins for macOS
 
-Five free plugins by [EKIDIO SOUND](https://ekidio.hu). Free to use, including in commercial productions.
+Ten free plugins by [EKIDIO SOUND](https://ekidio.hu). Free to use, including in commercial productions.
 
 | Plugin | What it does | Download |
 |---|---|---|
@@ -9,6 +9,11 @@ Five free plugins by [EKIDIO SOUND](https://ekidio.hu). Free to use, including i
 | [HARMOVOXON](#harmovoxon) | Real-time vocoder | [1.0.0](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/harmovoxon-v1.0.0/EKIDIO-SOUND-HARMOVOXON-1.0.0.dmg) |
 | [CLEANEKI](#cleaneki) | Transparent mastering compressor | [2.7.2](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/cleaneki-v2.7.2/EKIDIO-SOUND-CLEANEKI-2.7.2.dmg) |
 | [BERGA LITE](#berga-lite) | Tube enhancer | [0.26.0](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/bergalite-v0.26.0/BERGALITE-0.26.0.pkg) |
+| [RADIGRID](#radigrid) | Tempo-synced stutter and glitch | [1.0.0](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/radigrid-v1.0.0/EKIDIO-SOUND-RADIGRID-1.0.0.dmg) |
+| [BASESTART](#basestart) | Sidechain-style pumping | [1.0.0](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/basestart-v1.0.0/EKIDIO-SOUND-BASESTART-1.0.0.dmg) |
+| [APEX-4K](#apex-4k) | Console channel strip | [0.7.0 beta](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/apex4k-v0.7.0/EKIDIO-SOUND-APEX4K-0.7.0.dmg) |
+| [TONSTER](#tonster) | Tonal booster | [0.1.2 beta](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/tonster-v0.1.2/EKIDIO-SOUND-TONSTER-0.1.2.dmg) |
+| [PREDESK](#predesk) | Complete channel strip | [0.1.0 beta](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/predesk-v0.1.0/EKIDIO-SOUND-PREDESK-0.1.0.dmg) |
 
 **Requirements:** macOS 11 or newer, Apple Silicon or Intel, an Audio Unit host such as Logic Pro.
 
@@ -103,6 +108,89 @@ More: https://ekidio.hu/p/bergalite.html
 Want full control? See the full [BERGA](https://ekidio.hu/p/berga.html).
 
 **[Download BERGA LITE](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/bergalite-v0.26.0/BERGALITE-0.26.0.pkg)**
+
+## RADIGRID
+
+<img src="images/radigrid.jpg" width="700" alt="The RADIGRID plugin panel">
+
+**Tempo-synced stutters, repeats and glitches.** Paint a pattern on the grid and RADIGRID follows your bars, for transitions, drops and radio production.
+
+- **Step grid:** repeat, stuck, reverse, tape stop and mute
+- **Curves for volume, pitch, filter and pan:** draw them or set them in steps
+- **BUILD:** Rise, Catch, Break and Tail patterns with six variations, plus a dice for random ones
+- **TRIGGER:** follow the bars of your song or start on a hit
+
+More: https://ekidio.hu/p/radigrid.html
+
+**[Download RADIGRID](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/radigrid-v1.0.0/EKIDIO-SOUND-RADIGRID-1.0.0.dmg)**
+
+## BASESTART
+
+<img src="images/basestart.jpg" width="700" alt="The BASESTART plugin panel">
+
+**The fastest way to classic sidechain pumping.** Load it and it works, synced to your tempo.
+
+- **Drawable volume curve:** add, drag and bend points
+- **RATE:** synced to the host tempo
+- **AMOUNT:** how deep it pumps
+- **KICK SAFE:** smooths the curve
+
+More: https://ekidio.hu/p/basestart.html
+
+**[Download BASESTART](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/basestart-v1.0.0/EKIDIO-SOUND-BASESTART-1.0.0.dmg)**
+
+## APEX-4K
+
+<img src="images/apex4k.jpg" width="700" alt="The APEX-4K plugin panel">
+
+**A console-style channel strip with full Mid/Side processing.** Every move shows up live on the EQ curve and the compressor display.
+
+- **4-band EQ** with high-pass and low-pass filters
+- **Gate** and **VCA compressor**
+- **M/S mode:** MID and SIDE each get their own filters, EQ, gate and compressor
+- **ORDER switch:** choose how the EQ and dynamics are chained
+- 20 presets
+
+**Beta:** this is an early version, so controls and sound may still change before 1.0.
+
+More: https://ekidio.hu/p/apex4k.html
+
+**[Download APEX-4K](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/apex4k-v0.7.0/EKIDIO-SOUND-APEX4K-0.7.0.dmg)**
+
+## TONSTER
+
+<img src="images/tonster.jpg" width="700" alt="The TONSTER plugin panel">
+
+**A tonal booster.** Boost or cut individual musical notes, together with their octaves, to fill out a sound in key or clean up clashing notes.
+
+- **Eight note lanes**, each with its own octaves and level
+- **Reverb and delay** for every lane
+- **MORPH:** glide or fade between two sets of notes
+- **TRANSPOSE ALL:** move every note together
+- **Live spectrum** and adjustable A4 tuning
+
+**Beta:** this is an early version, so controls and sound may still change before 1.0.
+
+More: https://ekidio.hu/p/tonster.html
+
+**[Download TONSTER](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/tonster-v0.1.2/EKIDIO-SOUND-TONSTER-0.1.2.dmg)**
+
+## PREDESK
+
+<img src="images/predesk.jpg" width="700" alt="The PREDESK plugin panel">
+
+**A complete channel strip.** Preamp, gate, de-esser, opto compressor, EQ, tube saturation, density, Mid/Side and limiter on one panel.
+
+- **PREAMP** with drive, low cut and phase
+- **OPTO** with compressor and limiter modes
+- **3-TUBE SATURATION** for the lows, mids and highs
+- **Monitor reverb and delay:** hear them while you record. They switch off in an offline bounce
+
+**Beta:** this is an early version, so controls and sound may still change before 1.0.
+
+More: https://ekidio.hu/p/predesk.html
+
+**[Download PREDESK](https://github.com/Ekidio/ekidio-lab-plugins/releases/download/predesk-v0.1.0/EKIDIO-SOUND-PREDESK-0.1.0.dmg)**
 
 ## More free plugins
 
